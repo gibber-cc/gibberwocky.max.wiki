@@ -17,3 +17,11 @@ Add a `[gibberwocky]` object to your Max patcher. Turn on audio in the patcher, 
 
 Send the `[gibberwocky]` object a `bang` to open the editor (alternatively, just open http://gibberwocky.cc/burble in your browser). In the editor's console, if it says "gibberwocky.max is ready to burble", you're all set!
 
+## What can Gibberwocky modulate?
+
+Gibberwocky -> Max
+
+- `message` => messages/lists from [gibberwocky] 1st outlet
+- `param` => messages to UI objects with scripting names
+- `device` => messages to device objects (including sending midinotes and setting parameters)
+- `signal` => audio outlets of [gibberwocky]
