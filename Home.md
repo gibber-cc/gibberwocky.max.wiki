@@ -55,5 +55,23 @@ hello("world")
 
 ## Device
 
-## Signal
+### midinote
 
+```
+// midi note number:
+devices['synth'].midinote( 60 )  
+```
+
+```
+// midi note number, midi velocity, duration in ms:
+devices['synth'].midinote( 60, 120, 1000 )  
+```
+
+Note, velocity, and duration can all be sequenced independently:
+```
+devices['bass'].midinote.seq( 60, 1/2 )
+devices['bass'].velocity.seq( [16, 64, 127], 1/2 )
+devices['bass'].duration.seq( [10, 100,500], 1/2 )
+```
+
+## Signal
