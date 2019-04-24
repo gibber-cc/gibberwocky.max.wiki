@@ -55,6 +55,13 @@ hello("world")
 
 ## Device
 
+### parameters
+
+```
+// alternate filter cutoff between 100Hz and 10kHz every beat:
+devices['synth']['cutoff'].seq([100, 10000], 1/4)
+```
+
 ### midinote
 
 ```
