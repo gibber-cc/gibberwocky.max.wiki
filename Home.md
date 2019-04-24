@@ -25,3 +25,33 @@ Gibberwocky -> Max
 - `param` => messages to UI objects with scripting names
 - `device` => messages to device objects (including sending midinotes and setting parameters)
 - `signal` => audio outlets of [gibberwocky]
+
+## Message
+
+```
+message("hello")("world")
+```
+
+...will send the message `hello world` out of the gibberwocky 1st outlet. So will:
+
+```
+message("hello.world")    
+```
+
+A message path of this kind can also be stored as an callable object, for re-use:
+
+```
+hello = message("hello")
+hello("world")
+```
+
+
+
+
+
+## Param
+
+## Device
+
+## Signal
+
