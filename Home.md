@@ -1,2 +1,2 @@
 
-# Quick Gibberwocky cheat-sheet
+# Quick Gibberwocky/Max cheat-sheet
