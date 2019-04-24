@@ -17,6 +17,8 @@ Add a `[gibberwocky]` object to your Max patcher. Turn on audio in the patcher, 
 
 Send the `[gibberwocky]` object a `bang` to open the editor (alternatively, just open http://gibberwocky.cc/burble in your browser). In the editor's console, if it says "gibberwocky.max is ready to burble", you're all set!
 
+Note: You might need to open port 8081 on your firewall.
+
 ## What can Gibberwocky modulate?
 
 Gibberwocky -> Max
