@@ -1,6 +1,4 @@
 
-# Quick Gibberwocky/Max cheat-sheet
-
 What is Gibberwocky for Max?
 
 A quick way to augment a Max patcher with live coded sequencing & modulations. Live coding happens in a browser-based text editor, following similar idioms as in the widely-used [Gibber](https://gibber.cc) environment. Modulations can be messages, UI knob tweaks, and even arbitrary signal graphs.  
@@ -15,7 +13,7 @@ Make sure you have a recent version of Chrome (or Firefox or Safari (or maybe ev
 
 ## Using Gibberwocky
 
-Add a [gibberwocky] object to your Max patcher. Send it a `bang` to open the editor (or open http://gibberwocky.cc/burble) 
+Add a `[gibberwocky]` object to your Max patcher. Turn on audio in the patcher, if it isn't already on.
 
-
+Send the `[gibberwocky]` object a `bang` to open the editor (alternatively, just open http://gibberwocky.cc/burble in your browser). In the editor's console, if it says "gibberwocky.max is ready to burble", you're all set!
 
