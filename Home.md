@@ -40,6 +40,10 @@ message("hello")("world")
 message("hello.world")    
 ```
 
+```
+synth1.a.b.c.d.e.f.g.h( 'i?' ) // sends 'synth1 a b c d e f g h i?'
+```
+
 A message path of this kind can also be stored as an callable object, for re-use:
 
 ```
@@ -47,9 +51,24 @@ hello = message("hello")
 hello("world")
 ```
 
+### Sequencing
 
+Messages (and params and device params etc.) can also be *sequenced*:
 
+```
+// sends "hello world" every whole note:
+message("hello").seq("world", 1)
 
+// sends "hello world" every quarter note:
+message("hello").seq("world", 1/4)
+```
+
+If the arguments to `seq(val, dur)` are arrays, they will be iterated over each time:
+
+```
+// alternates between sending "hello me" and "hello you" every quarter note
+message("hello").seq(["me", "you"], 1/4)
+```
 
 ## Param
 
@@ -58,6 +77,9 @@ hello("world")
 ### parameters
 
 ```
+// set the synth resonance:
+devices['synth']['filter_resonance'](.95)
+
 // alternate filter cutoff between 100Hz and 10kHz every beat:
 devices['synth']['cutoff'].seq([100, 10000], 1/4)
 ```
@@ -79,6 +101,12 @@ Note, velocity, and duration can all be sequenced independently:
 devices['bass'].midinote.seq( 60, 1/2 )
 devices['bass'].velocity.seq( [16, 64, 127], 1/2 )
 devices['bass'].duration.seq( [10, 100,500], 1/2 )
+```
+
+### Note
+
+```
+devices['synth'].note( 'eb4' )
 ```
 
 ## Signal
