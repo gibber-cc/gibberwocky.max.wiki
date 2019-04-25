@@ -114,6 +114,12 @@ devices['synth'].note( 'eb4' )
 
 ## Sequencing
 
+You can stop all sequences in gibberwocky with the Ctrl+. keyboard shortcut (Ctrl + period). You can also stop all sequences on a specific channel:
+
+```
+devices['synth'].stop()
+```
+
 ### Euclid
 
 You can also specify Euclidean rhythms using the Euclid() function, which returns a pattern:
