@@ -88,7 +88,7 @@ devices['bass'].duration.seq( [10, 100,500], 1/2 )
 
 ### Euclid
 
-Generates Euclidean rhythms using the given divisors:
+You can also specify Euclidean rhythms using the Euclid() function, which returns a pattern:
 
 ```
 devices['drums'].midinote.seq( 36, Euclid(5,8) )
