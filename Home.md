@@ -82,3 +82,15 @@ devices['bass'].duration.seq( [10, 100,500], 1/2 )
 ```
 
 ## Signal
+
+
+## Sequencing
+
+### Euclid
+
+Generates Euclidean rhythms using the given divisors:
+
+```
+devices['drums'].midinote.seq( 36, Euclid(5,8) )
+```
+
