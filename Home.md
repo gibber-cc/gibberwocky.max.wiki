@@ -98,15 +98,8 @@ Euclidean rhythms are specifcations of rhythm using
 a number of pulses allocated over a number of beats.
 The algorithm attempts to distribute the pulses as
 evenly as possible over all beats while maintaining
-a grid. You can read a paper describing this here:
-
-http://archive.bridgesmathart.org/2005/bridges2005-47.pdf
-
-For example, consider the rhythm '5,8' where there
-are 5 pulses over the span of eight notes while
-maintaining a temporal grid. The algorithm distributes 
-these as follows: "x.xx.xx." where 'x' represents a pulse
-and '.' represents a rest. Below are a few other examples:
+a grid. Examples of these distributions are given below (where 'x' represents a pulse
+and '.' represents a rest):
 
 ```
 1,4 : x...
@@ -114,6 +107,7 @@ and '.' represents a rest. Below are a few other examples:
 2,5 : x.x..
 3,5 : x.x.x
 3,8 : x..x..x.
+5,8 : x.xx.xx. 
 4,9 : x.x.x.x..
 5,9 : x.x.x.x.x
 ```
@@ -124,3 +118,6 @@ also determines the time used by each beat; selecting
 you can also specify a different temporal resolution for
 the resulting pattern: '5,8,1/16' means 5 pulses spread
 across 8 beats where each beat is a 1/16th note.
+
+
+You can read a paper describing Euclidean rhythms here: http://archive.bridgesmathart.org/2005/bridges2005-47.pdf
