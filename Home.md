@@ -108,6 +108,7 @@ maintaining a temporal grid. The algorithm distributes
 these as follows: "x.xx.xx." where 'x' represents a pulse
 and '.' represents a rest. Below are a few other examples:
 
+```
 1,4 : x...
 2,3 : x.x
 2,5 : x.x..
@@ -115,6 +116,7 @@ and '.' represents a rest. Below are a few other examples:
 3,8 : x..x..x.
 4,9 : x.x.x.x..
 5,9 : x.x.x.x.x
+```
 
 As in Gibber, by default the number of beats chosen
 also determines the time used by each beat; selecting
