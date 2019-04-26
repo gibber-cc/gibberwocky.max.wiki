@@ -70,6 +70,12 @@ If the arguments to `seq(val, dur)` are arrays, they will be iterated over each 
 message("hello").seq(["me", "you"], 1/4)
 ```
 
+You can stop all sequences in gibberwocky with the Ctrl+. keyboard shortcut (Ctrl + period). You can also stop all sequences on a specific object:
+
+```
+devices['synth'].stop()
+```
+
 ## Param
 
 ## Device
@@ -111,13 +117,57 @@ devices['synth'].note( 'eb4' )
 
 ## Signal
 
+You can send gen~ graphs from the browser to gibberwocky to be compiled and run within Max. Most [gen~ operators](https://docs.cycling74.com/max7/vignettes/gen~_operator) are available in gibberwocky. This section provides a quick tutorial on creating a simple LFO.
 
-## Sequencing
-
-You can stop all sequences in gibberwocky with the Ctrl+. keyboard shortcut (Ctrl + period). You can also stop all sequences on a specific channel:
+In gen~, the `cycle` function generates a sine oscillator (as opposed to `sin`, which calculates the mathematical sin of a number). Let's start by passing a straight sine oscillator to our leftmost signal output.
 
 ```
-devices['synth'].stop()
+osc = cycle(4)
+signals[0]( osc )
+```
+
+We can access the properties of any gen~ object using bracket notation, starting from `0`. In the above example, the first parameter of our `osc` object is the frequency (which we set to four) which means we can change it as follows:
+
+```
+osc[0]( 2 )
+// sequence changes to frequency over time
+osc[0].seq( [2,4,8], 1/2 )
+```
+
+Typically for an LFO you'll want to also have control over the amplitude (or gain) of the signal, and the center point (or bias). We can create this using an offset and a multiplier.
+
+```
+// create a sine oscillator bias and amp of .5, yielding a range of {0,1}
+osc = cycle(4)
+amp = mul( .5, osc )
+bias= add( .5, amp )
+signals[0]( bias )
+
+// sequence amp
+amp[0].seq( [.5,.25,.15], 1 )
+```
+
+This can be shortened:
+```
+osc = add( .5, mul( .5, cycle(2) ) 
+```
+
+In the above codeblock, `osc[0]` controls the bias, `osc[1]` controls the gain, and `osc[2]` controls the frequency.
+
+## Sequencing with signals
+gibberwocky makes it easy to sample continuous waveforms in order to generate patterns for sequencing. If we pass a `gen~` graph (similar to the LFO we created in the last section) to a sequence, we can then specify how often we want to sample it in order to trigger output. For example, to create a pattern of notes distributed between {-7,7} along a sine wave:
+
+```
+osc = round( mul( cycle(1), 4 ) )
+devices['synth'].note.seq( osc, [1/4,1/8] )
+```
+
+This can also be fun to use with drums, where triggering different notes triggers different sounds. The below oscillator will range from 36–44:
+```
+osc = cycle( btof(4) ) // btof is beats-to-frequency
+amp = mul( 4, osc )
+bias= add( 40, amp )
+devices.drums.midinote.seq( bias, 1/16 )
 ```
 
 ### Euclid
