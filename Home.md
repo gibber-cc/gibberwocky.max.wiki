@@ -47,7 +47,9 @@ Gibberwocky => Max:
 - `device` => messages to Live device objects (including sending midinotes and setting parameters)
 - `signal` => audio outlets of [gibberwocky]
 
-All of the above can also be sequenced with patterns and pattern generators.
+All of the above can also be triggered in repeating sequences, using the `seq(values, timings)` method. 
+
+Gibberwocky provides a healthy set of generators for sequencing values and timings nicely.
 
 ## Messages
 
