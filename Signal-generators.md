@@ -24,6 +24,7 @@ accum(amount, reset)
 sah(input_to_sample, control, threshold)
 
 // fades from `from` to `to` over `time` beats
+// then replaces the graph with a constant value of `to`
 fade(time, from, to)
 
 // convert period_in_beats to a frequency in Hz
