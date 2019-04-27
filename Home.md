@@ -77,10 +77,10 @@ A message path of this kind can also be stored as an callable object, for re-use
 hello = message("hello")
 hello("world") 
 
-yo = message(“yo”)
-yo(“hi”) => “yo hi”
-yo(“lo”) => “yo lo”
-yo.seq(“yo”, 1/4) => “yo yo” … “yo yo” … “yo yo” … 
+yo = message("yo")
+yo("hi") => "yo hi"
+yo("lo") => "yo lo"
+yo.seq("yo", 1/4) => “yo yo” … “yo yo” … “yo yo” … 
 ```
 
 ### Sequencing
