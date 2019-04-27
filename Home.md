@@ -23,16 +23,6 @@ Send the `[gibberwocky]` object a `bang` to open the editor (alternatively, just
 
 -----
 
-## What can Gibberwocky modulate?
-
-Gibberwocky => Max:
-
-- `message` => messages/lists to receive objects or to [gibberwocky] 1st outlet
-- `param` => messages objects with scripting names
-- `device` => messages to Live device objects (including sending midinotes and setting parameters)
-- `signal` => audio outlets of [gibberwocky]
-
-All of the above can also be sequenced with patterns and pattern generators.
 
 ## Editing cheat-sheet
 
@@ -47,6 +37,20 @@ You can stop all sequences in gibberwocky with the Ctrl+. keyboard shortcut (Ctr
 ### Drag and drop from the MOM
 
 Open the "schemas" tab and select the `mom` (Max object model) to see what entry points have been detected. This list gets updated whenever you save the patcher with the `[gibberwocky]` object in it. You can drag any item in the list into the editor to quickly create the corresponding code to modulate it.
+
+
+-----
+
+## What can Gibberwocky modulate?
+
+Gibberwocky => Max:
+
+- `message` => messages/lists to receive objects or to [gibberwocky] 1st outlet
+- `param` => messages objects with scripting names
+- `device` => messages to Live device objects (including sending midinotes and setting parameters)
+- `signal` => audio outlets of [gibberwocky]
+
+All of the above can also be sequenced with patterns and pattern generators.
 
 ## Messages
 
