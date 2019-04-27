@@ -21,9 +21,6 @@ Send the `[gibberwocky]` object a `bang` to open the editor (alternatively, just
 
 > Note: You might need to open port 8081 on your firewall.
 
------
-
-
 ## Editing cheat-sheet
 
 ### Triggering/stopping key commands
