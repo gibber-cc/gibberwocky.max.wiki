@@ -146,7 +146,7 @@ params["foo"].seq(Rndi(127), 1/4) // on every quarter note, sends a random integ
 
 ## Devices
 
-Live Devices are usually given scripting names by default, which makes it easy to address them. The MOM also grabs all the parameters within a device so you can modulate those directly. 
+Live Devices (`[amxd~]`) are usually given scripting names by default, which makes it easy to address them. The MOM also grabs all the parameters within a device so you can modulate those directly. 
 
 ### parameters
 
