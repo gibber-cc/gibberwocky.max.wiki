@@ -269,18 +269,27 @@ devices['bass'].duration.seq( [10, 100,500], 1/2 )
 devices['synth'].midichord( [60, 63, 67] )  
 ```
 
-### sequencing with "tracks"
+### Note on sequencing chord and midichord
 
-Note how only one of these will actually run, even if you trigger both:
+We can also **sequence** calls to chord() and midichord(). To move between different chords, we need to pass an array of arrays:
+
+```javascript 
+devices['synth'].midichord.seq( [[60,64,68], [62,66,72]], 1/2 )
+
+devices['synth'].chord.seq( [[0,2,4,5], [1,3,4,6]], 1 )
+```
+
+
+## Sequencing with "tracks"
+
+Everything that can be sequenced can also have multiple "tracks". Normally, without specifying a track, only one sequence will operate at once. For example, only one of these will actually run, even if you trigger both:
 
 ```javascript 
 devices['synth'].midinote.seq( 72, 1/4 )
 devices['synth'].midinote.seq( 48, 1/4 )
 ```
 
-By default, gibberwocky will replace an existing sequence with a new one. 
-
-To set up multiple sequences, you can add a "track" ID number as a third argument to .seq():
+That is, by default, gibberwocky will replace an existing sequence with a new one. To set up multiple sequences, you can add a "track" ID number as a third argument to .seq():
 
 ```javascript 
 devices['synth'].midinote.seq( 60, 1/2, 1 ) 
@@ -308,18 +317,6 @@ You can also stop all sequences on a specific object:
 ```javascript
 devices['synth'].stop()
 ```
-
-
-### Note on sequencing chord and midichord
-
-We can also **sequence** calls to chord() and midichord(). To move between different chords, we need to pass an array of arrays:
-
-```javascript 
-devices['synth'].midichord.seq( [[60,64,68], [62,66,72]], 1/2 )
-
-devices['synth'].chord.seq( [[0,2,4,5], [1,3,4,6]], 1 )
-```
-
 
 
 ## Signals
