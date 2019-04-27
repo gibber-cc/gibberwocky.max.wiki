@@ -28,7 +28,7 @@ Send the `[gibberwocky]` object a `bang` to open the editor (alternatively, just
 Gibberwocky => Max:
 
 - `message` => messages/lists from [gibberwocky] 1st outlet
-- `param` => messages to objects with scripting names
+- `param` => messages to receive objects or objects with scripting names
 - `device` => messages to Live device objects (including sending midinotes and setting parameters)
 - `signal` => audio outlets of [gibberwocky]
 
@@ -131,7 +131,7 @@ message("die").seq(Rndi(6), 1/4)   // random die roll every beat
 
 ## Param
 
-Forwards messages directly to Max objects with scripting names. 
+Forwards messages directly to Max objects with scripting names, or named `[receive]` objects.
 
 For example, can be handy to name `attrui` or other UI objects and address them directly without drawing patch cords everywhere:
 
