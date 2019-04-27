@@ -1,7 +1,7 @@
 
 What is Gibberwocky for Max?
 
-Brings together the marvelous magic of [Max/MSP](https://cycling74.com) and the glorious live coding of [Gibber](https://gibber.cc). A quick way to augment a Max patcher with live coded sequencing & modulations. Live coding happens in a browser-based text editor, following similar idioms as in [Gibber](https://gibber.cc), a widely-used web-based live coding language. Modulations can be messages, UI knob tweaks, and even arbitrary signal graphs.  
+Brings together the marvelous magic of [Max/MSP](https://cycling74.com), and the glorious goo of [Gibber](https://gibber.cc), a widely-used web-based live coding language. That means a quick way to augment a Max patcher with live coded sequencing & modulations. Live coding happens in a browser-based text editor, and modulations can be messages, UI knob tweaks, and even arbitrary signal graphs.  
 
 ## Installing
 
