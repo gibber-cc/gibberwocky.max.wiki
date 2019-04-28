@@ -64,7 +64,7 @@ Gibberwocky provides a healthy set of generators for sequencing values and timin
 Gibberwocky's `seq()` can also handle functions in place of arrays, to generate patterns for us. Any Javascript function can be used to generate values for `seq()`, but Gibberwocky provides a few rich and useful examples oriented to specific tasks:
 
 - `Pattern()`: an arbitrary sequential pattern that can return a sequence of values over and over again, which can also be modifed as it plays
-- `Arp()`: an arpeggiator designed to generate values for `note()`
+<!-- - `Arp()`: an arpeggiator designed to generate values for `note()` -->
 - Generators designed to create timing values for `seq()`:
 	- `Euclid()`: timings based on Euclidean rhythms
 	- `Hex()`: timings based on binary patterns
@@ -536,7 +536,7 @@ Normally the step size is 1/16th notes, however you can change this with a secon
 devices['drums'].midinote.seq( 36, Hex('8', 1/4) ) /* 1000 */
 ```
 
-
+<!--
 ### Arp
 
 Designed to work with `note()`
@@ -554,6 +554,8 @@ myarp.transpose.seq( 1,1 )
 // reset arpeggiator
 myarp.reset()
 ```
+
+-->
 
 ### Signals as patterns
 
