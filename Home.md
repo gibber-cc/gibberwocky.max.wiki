@@ -33,12 +33,17 @@ Multiple lines: select the code, and press Ctrl-Enter.
 
 You can stop all sequences in gibberwocky with the Ctrl+. keyboard shortcut (Ctrl + period). 
 
-If you lost the connection (e.g. Max crashed & restarted), you can reconnect to it by triggering `connect()`
-
 ### Drag and drop from the MOM
 
 Open the "schemas" tab and select the `mom` (Max object model) to see what entry points have been detected. This list gets updated whenever you save the patcher with the `[gibberwocky]` object in it. You can drag any item in the list into the editor to quickly create the corresponding code to modulate it.
 
+### Tips
+
+Remember, audio must be enabled in Max.
+
+Patcher must be saved for the MoM schema to update.
+
+If you lost the connection (e.g. Max crashed & restarted), you can reconnect to it by triggering `connect()`
 
 -----
 
