@@ -13,9 +13,11 @@ Make sure you have a recent version of Chrome (or Firefox or Safari (or maybe ev
 
 ## Using Gibberwocky
 
-Add a `[gibberwocky]` object to your Max patcher. Turn on audio in the patcher, if it isn't already on.
+- Add a `[gibberwocky]` object to your Max patcher. 
+   - make it `[gibberwocky @sync link]` if you want to play together over a local network
+- **Turn on audio in the patcher**, if it isn't already on.
 
-> Note: you should only have 1 `[gibberwocky]` object open at any time.
+> Note: you should only have 1 `[gibberwocky]` object open at any time. It might not behave nicely otherwise.
 
 Send the `[gibberwocky]` object a `bang` to open the editor (alternatively, just open http://gibberwocky.cc/burble in your browser). In the editor's console, if it says "gibberwocky.max is ready to burble", you're all set!
 
@@ -30,6 +32,8 @@ Single lines: put the cursor on the line and press Ctrl-Enter.
 Multiple lines: select the code, and press Ctrl-Enter.
 
 You can stop all sequences in gibberwocky with the Ctrl+. keyboard shortcut (Ctrl + period). 
+
+If you lost the connection (e.g. Max crashed & restarted), you can reconnect to it by triggering `connect()`
 
 ### Drag and drop from the MOM
 
