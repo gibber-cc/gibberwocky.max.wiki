@@ -60,6 +60,23 @@ All of the above can also be triggered in repeating sequences, using the `seq(va
 
 Gibberwocky provides a healthy set of generators for sequencing values and timings nicely.
 
+
+Gibberwocky's `seq()` can also handle functions in place of arrays, to generate patterns for us. Any Javascript function can be used to generate values for `seq()`, but Gibberwocky provides a few rich and useful examples oriented to specific tasks:
+
+- `Pattern()`: an arbitrary sequential pattern that can return a sequence of values over and over again, which can also be modifed as it plays
+- `Arp()`: an arpeggiator designed to generate values for `note()`
+- Generators designed to create timing values for `seq()`:
+	- `Euclid()`: timings based on Euclidean rhythms
+	- `Hex()`: timings based on binary patterns
+	- `Automata()`: timings based on 1D cellular automata 
+- Signal generators can also be used in sequences; the signals will be "sampled" at the timing points to generate new values
+
+Gibberwocky also provides some objects to quickly spawn multiple sequences:
+- `Steps()`: a set of generators optimized for drum machine patterns with strings
+- `HexSteps`: Multiple note sequences like `Steps()`, but using patterns like `Hex()`
+
+----
+
 ## Messages
 
 ```javascript
@@ -390,27 +407,7 @@ btof(period_in_beats) // convert period_in_beats to a frequency in Hz
 [See full list of generators here](https://github.com/gibber-cc/gibberwocky.max/wiki/Signal-generators)
 
 
-## Pattern generators
-
-Gibberwocky's `seq()` can also handle functions in place of arrays, to generate patterns for us. 
-
-Any Javascript function can be used to generate values for `seq()`, but Gibberwocky provides a few rich and useful examples oriented to specific tasks:
-
-- `Pattern()`: an arbitrary sequential pattern that can return a sequence of values over and over again, which can also be modifed as it plays
-- `Arp()`: an arpeggiator designed to generate values for `note()`
-- Generators designed to create timing values for `seq()`:
-	- `Euclid()`: timings based on Euclidean rhythms
-	- `Hex()`: timings based on binary patterns
-	- `Automata()`: timings based on 1D cellular automata 
-- Signal generators can also be used in sequences; the signals will be "sampled" at the timing points to generate new values
-
-Gibberwocky also provides some objects to quickly spawn multiple sequences:
-- `Steps()`: a set of generators optimized for drum machine patterns with strings
-- `HexSteps`: Multiple note sequences like `Steps()`, but using patterns like `Hex()`
-
-
-
-### Pattern
+## Pattern
 
 An arbitrary sequential pattern that can return a sequence of values over and over again.
 
