@@ -27,9 +27,11 @@ Send the `[gibberwocky]` object a `bang` to open the editor (alternatively, just
 
 ### Triggering/stopping key commands
 
-Single lines: put the cursor on the line and press Ctrl-Enter.
+Single lines: put the cursor on the line and press Ctrl-Enter (starts at the next measure) or Shift-Enter (starts ASAP)
 
-Multiple lines: select the code, and press Ctrl-Enter.
+Multiple contiguous lines: place the cursor, press Option-Enter (starts at the next measure) or Shift-Option-Enter (starts ASAP)  
+
+Any selected text: Ctrl-Enter (starts at the next measure) or Shift-Enter (starts ASAP)
 
 You can stop all sequences in gibberwocky with the Ctrl+. keyboard shortcut (Ctrl + period). 
 
