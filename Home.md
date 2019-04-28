@@ -58,12 +58,7 @@ Gibberwocky => Max:
 - `device` => messages to Live device objects (including sending midinotes and setting parameters)
 - `signal` => audio outlets of [gibberwocky]
 
-All of the above can also be triggered in repeating sequences, using the `seq(values, timings)` method. 
-
-Gibberwocky provides a healthy set of generators for sequencing values and timings nicely.
-
-
-Gibberwocky's `seq()` can also handle functions in place of arrays, to generate patterns for us. Any Javascript function can be used to generate values for `seq()`, but Gibberwocky provides a few rich and useful examples oriented to specific tasks:
+All of the above can also be triggered in repeating sequences, using the `seq(values, timings)` method. Gibberwocky's `seq()` can also handle functions in place of arrays, to generate patterns for us. Any Javascript function can be used to generate values for `seq()`, but Gibberwocky provides a few rich and useful examples oriented to specific tasks:
 
 - `Pattern()`: an arbitrary sequential pattern that can return a sequence of values over and over again, which can also be modifed as it plays
 <!-- - `Arp()`: an arpeggiator designed to generate values for `note()` -->
