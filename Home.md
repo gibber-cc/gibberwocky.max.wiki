@@ -43,7 +43,7 @@ Remember, audio must be enabled in Max.
 
 Patcher must be saved for the MoM schema to update.
 
-If you lost the connection (e.g. Max crashed & restarted), you can reconnect to it by triggering `connect()`
+If you lost the connection (e.g. Max crashed & restarted), you can reconnect to it by triggering `connect()`. Or you can refresh the webpage (but you'll lose your code).
 
 -----
 
