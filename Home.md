@@ -77,6 +77,18 @@ Gibberwocky also provides some objects to quickly spawn multiple sequences:
 
 ----
 
+## Resources
+
+Docs: http://gibberwocky.cc 
+
+For a complete description of the gibberwocky API, see the [gibberwocky reference](http://gibberwocky.cc/reference). Otherwise the various tutorial are the best place to get started.
+
+For questions, answers, and announcements try the [mailing list](http://lurk.org/groups/gibber/) or the [gibber Slack channel](https://livecode.slack.com/messages/gibber/) for more informal discussion. If you aren't already a member of the Live Coding Slack group there's a [site that generates automatic invites](http://live-code-slack.herokuapp.com/).
+
+Source code: https://github.com/gibber-cc/gibberwocky.max
+
+----
+
 ## Messages
 
 ```javascript
@@ -647,18 +659,3 @@ Arrays can also be turned into random picker functions:
 devices['drums'].midinote.seq( [42,46].rnd(), 1/16 )
 
 ```
-
-
--------
-
-Resources
-
-Docs: http://gibberwocky.cc 
-
-For a complete description of the gibberwocky API, see the [gibberwocky reference](http://gibberwocky.cc/reference). Otherwise the various tutorial are the best place to get started.
-
-For questions, answers, and announcements try the [mailing list](http://lurk.org/groups/gibber/) or the [gibber Slack channel](https://livecode.slack.com/messages/gibber/) for more informal discussion. If you aren't already a member of the Live Coding Slack group there's a [site that generates automatic invites](http://live-code-slack.herokuapp.com/).
-
-Source code: https://github.com/gibber-cc/gibberwocky.max
-
---- 
